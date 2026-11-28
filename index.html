@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b16" />
+  <meta name="description" content="A creative developer portfolio showcasing web experiences, motion and interactive design." />
+  <title>Your Name — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b16;--panel:rgba(255,255,255,.065);--line:rgba(255,255,255,.13);--text:#f4f5ff;--muted:#a2a8c1;--violet:#9b8cff;--cyan:#72e5ed;--pink:#ff8fc8;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 15% 10%,rgba(106,83,255,.2),transparent 42%),radial-gradient(ellipse at 85% 35%,rgba(49,205,220,.13),transparent 38%),radial-gradient(ellipse at 55% 95%,rgba(208,93,174,.12),transparent 40%),#090b16}
+    body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.12;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.mono{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+    .nav{position:fixed;z-index:20;top:18px;left:50%;transform:translateX(-50%);width:min(1000px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(13,15,30,.62);backdrop-filter:blur(22px);box-shadow:0 12px 40px #0004}
+    .brand{font-weight:800;letter-spacing:-.06em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:25px;color:#c4c8dc;font-size:12px}.navlinks a{transition:color .25s}.navlinks a:hover{color:var(--cyan)}.nav-cta,.button{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:11px 17px;background:linear-gradient(120deg,rgba(155,140,255,.22),rgba(114,229,237,.12));font-size:12px;font-weight:700;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}.nav-cta:hover,.button:hover{transform:translateY(-4px) scale(1.025);border-color:var(--cyan);box-shadow:0 10px 35px rgba(114,229,237,.18);background:linear-gradient(120deg,rgba(155,140,255,.38),rgba(114,229,237,.22))}
+    .hero{min-height:100vh;display:grid;align-items:center;padding:150px 0 90px;position:relative}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}.dot{width:8px;height:8px;background:#7af0b1;border-radius:50%;box-shadow:0 0 16px #7af0b1}.hero h1{font-size:clamp(52px,8vw,98px);line-height:.98;letter-spacing:-.085em;margin:0 0 25px;font-weight:800}.gradient{background:linear-gradient(100deg,#fff 5%,#a99cff 48%,#79e9ec 95%);background-clip:text;color:transparent}.hero p{max-width:550px;color:var(--muted);font-size:16px;line-height:1.9;margin:0 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button.secondary{background:rgba(255,255,255,.035)}.hero-art{height:430px;position:relative;display:grid;place-items:center}.orb{width:270px;height:270px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff9 0 2%,#b7aaff 8%,#7966d8 35%,#302b69 65%,#14172c 75%);box-shadow:inset -22px -24px 45px #090b1680,0 0 85px #8d7aff55;animation:float 7s ease-in-out infinite;position:relative}.orb:after{content:"";position:absolute;inset:-30px;border-radius:50%;border:1px solid #a99cff45;transform:rotateX(68deg) rotate(-25deg);box-shadow:0 0 30px #8d7aff22}.orbit{position:absolute;width:390px;height:150px;border:1px solid #83e8ef55;border-radius:50%;transform:rotate(-28deg);animation:spin 18s linear infinite}.orbit:after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 25px var(--cyan);top:17px;left:48px}.float-tag{position:absolute;padding:12px 15px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.07);backdrop-filter:blur(15px);font:11px var(--mono);box-shadow:0 12px 35px #0004;animation:float 6s ease-in-out infinite}.tag-a{top:65px;left:0}.tag-b{right:-5px;bottom:75px;animation-delay:-2s}.tag-c{right:5px;top:55px;animation-delay:-4s}
+    .bubble{position:absolute;border:1px solid #fff3;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(135deg,#a99cff55,#72e5ed18);box-shadow:inset -8px -8px 20px #05071855,0 0 30px #9b8cff18;animation:float 8s ease-in-out infinite}.b1{width:40px;height:40px;top:20%;left:8%}.b2{width:22px;height:22px;top:68%;left:48%;animation-delay:-3s}.b3{width:62px;height:62px;right:8%;top:20%;animation-delay:-5s}
+    section{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}.section-head h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.07em;margin:10px 0 0}.section-head p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.8}
+    .glass{border:1px solid var(--line);background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(18px);box-shadow:0 20px 60px #0002}
+    .about-card{padding:32px;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;gap:40px}.about-card h3{font-size:25px;letter-spacing:-.05em;margin:0 0 15px}.about-card p{color:var(--muted);line-height:1.9;font-size:14px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{padding:22px;border:1px solid var(--line);border-radius:17px;background:#ffffff08}.stat strong{display:block;font-size:30px;letter-spacing:-.06em}.stat span{font:10px var(--mono);color:var(--muted);text-transform:uppercase}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:22px;border-radius:18px;min-height:150px;transition:transform .3s,border-color .3s,box-shadow .3s}.skill:hover,.project:hover{transform:translateY(-7px);border-color:#9b8cff88;box-shadow:0 18px 45px #7665d52b}.skill .symbol{font-size:24px;margin-bottom:24px}.skill h3{margin:0 0 6px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border-radius:22px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}.project-visual{height:220px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,#8f7aff55,transparent 60%),linear-gradient(135deg,#191b38,#111627)}.project:nth-child(2) .project-visual{background:radial-gradient(circle at 50% 50%,#72e5ed44,transparent 60%),linear-gradient(135deg,#10252f,#15172d)}.project:nth-child(3) .project-visual{background:radial-gradient(circle at 50% 50%,#ff8fc844,transparent 60%),linear-gradient(135deg,#2b1831,#15172d)}.project:nth-child(4) .project-visual{background:radial-gradient(circle at 50% 50%,#8cf0b744,transparent 60%),linear-gradient(135deg,#142b2a,#15172d)}.visual-word{font-size:clamp(38px,6vw,70px);font-weight:800;letter-spacing:-.09em;text-shadow:0 10px 35px #0008;transform:rotate(-7deg)}.visual-ring{position:absolute;width:180px;height:180px;border:1px solid #fff6;border-radius:50%;box-shadow:0 0 35px #9b8cff44,inset 0 0 35px #9b8cff22}.project-info{padding:22px}.project-info h3{margin:0 0 8px;font-size:18px}.project-info p{margin:0 0 17px;color:var(--muted);font-size:12px;line-height:1.7}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font:10px var(--mono);color:#c9c7ed;padding:6px 9px;border:1px solid var(--line);border-radius:99px;background:#fff06}
+    .motion-panel{padding:32px;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.motion-panel h3{font-size:30px;letter-spacing:-.06em;margin:10px 0}.motion-panel p{color:var(--muted);font-size:13px;line-height:1.9}.motion-stage{height:240px;border:1px solid var(--line);border-radius:18px;position:relative;overflow:hidden;background:radial-gradient(circle at center,#8c7cff25,transparent 65%)}.type-demo{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(27px,4vw,44px);font-weight:800;letter-spacing:-.08em}.type-demo span{background:linear-gradient(90deg,#fff,#9c8cff,#72e5ed);background-clip:text;color:transparent;animation:shimmer 4s ease-in-out infinite}.motion-bubble{position:absolute;width:50px;height:50px;border-radius:50%;border:1px solid #ffffff55;background:linear-gradient(135deg,#9b8cff88,#72e5ed22);animation:bob 5s ease-in-out infinite}.mb1{left:12%;top:18%}.mb2{right:13%;bottom:15%;width:25px;height:25px;animation-delay:-2s}.mb3{right:24%;top:12%;width:15px;height:15px;animation-delay:-1s}
+    .contact{padding:45px;border-radius:26px;text-align:center;position:relative;overflow:hidden}.contact h2{font-size:clamp(36px,6vw,62px);letter-spacing:-.08em;margin:12px 0}.contact p{color:var(--muted);font-size:14px;margin:0 auto 25px;max-width:480px;line-height:1.8}.contact-glow{position:absolute;width:280px;height:280px;border-radius:50%;background:#8c7cff22;filter:blur(50px);left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}.contact>*:not(.contact-glow){position:relative}
+    footer{padding:30px 0 45px;color:#777f9c;font:11px var(--mono);display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}@keyframes spin{to{transform:rotate(332deg)}}@keyframes shimmer{0%,100%{filter:hue-rotate(0)}50%{filter:hue-rotate(35deg)}}@keyframes bob{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(15px,-20px) scale(1.12)}}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{height:340px;grid-row:1}.hero-copy{grid-row:2}.orb{width:210px;height:210px}.orbit{width:310px;height:120px}.skills{grid-template-columns:repeat(2,1fr)}.about-card,.motion-panel{grid-template-columns:1fr}.navlinks{display:none}.section-head{align-items:start;flex-direction:column}.projects{grid-template-columns:1fr}}
+    @media(max-width:480px){.wrap{width:min(100% - 30px,1120px)}section{padding:70px 0}.hero{padding-top:120px}.hero-art{height:290px}.orb{width:175px;height:175px}.orbit{width:260px;height:100px}.tag-a{left:-5px}.tag-b{right:-5px}.skills{gap:9px}.skill{padding:16px;min-height:140px}.about-card,.motion-panel,.contact{padding:23px}.stats{gap:8px}.stat{padding:15px}.stat strong{font-size:24px}footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+  <nav class="nav">
+    <a class="brand" href="#home">YN<span>.</span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Expertise</a><a href="#work">Selected work</a><a href="#motion">Motion lab</a></div>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow mono"><span class="dot"></span> Available for select projects</div>
+          <h1>Designing<br>the <span class="gradient">digital</span><br>feeling.</h1>
+          <p>Hey, I'm <strong>Your Name</strong> — a creative developer building expressive digital experiences with thoughtful interfaces, modern web technology and a little bit of motion magic.</p>
+          <div class="actions"><a class="button" href="#work">Explore my work <span>↘</span></a><a class="button secondary" href="#contact">Get in touch <span>↗</span></a></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract glowing 3D orb artwork">
+          <div class="orbit"></div><div class="orb"></div>
+          <div class="float-tag tag-a">✳ Creative development</div><div class="float-tag tag-b">React · Next.js</div><div class="float-tag tag-c">✦ Motion first</div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about"><div class="wrap reveal">
+      <div class="section-head"><div><div class="mono">01 / A little introduction</div><h2>Beyond the pixels.</h2></div><p>Equal parts design curiosity and development craft. I turn ambitious ideas into polished, usable experiences.</p></div>
+      <div class="about-card glass"><div><h3>Good design should feel as good as it looks.</h3><p>I enjoy the space where visual storytelling meets clean engineering. From a crisp landing page to a fully interactive product experience, I care about the details: rhythm, type, transitions, accessibility and performance.</p><p>This demo is a starting point. Replace the sample copy, project previews and contact details with your own story.</p></div><div class="stats"><div class="stat"><strong>01<span>+</span></strong><span>Curious mindset</span></div><div class="stat"><strong>24/7</strong><span>Ideas in motion</span></div><div class="stat"><strong>∞</strong><span>Things to create</span></div><div class="stat"><strong>100%</strong><span>Detail focused</span></div></div></div>
+    </div></section>
+
+    <section id="skills"><div class="wrap reveal">
+      <div class="section-head"><div><div class="mono">02 / Tools & capabilities</div><h2>My creative stack.</h2></div><p>A flexible toolkit for building fast, accessible and memorable web experiences.</p></div>
+      <div class="skills">
+        <article class="skill glass"><div class="symbol">⚛</div><h3>React JS</h3><p>Reusable components and dynamic interfaces.</p></article>
+        <article class="skill glass"><div class="symbol">◈</div><h3>Next.js</h3><p>Modern routing, rendering and full-stack foundations.</p></article>
+        <article class="skill glass"><div class="symbol">✳</div><h3>Motion design</h3><p>Micro-interactions, transitions and scroll reveals.</p></article>
+        <article class="skill glass"><div class="symbol">⌘</div><h3>UI / UX</h3><p>Visual systems, responsive layouts and usability.</p></article>
+        <article class="skill glass"><div class="symbol">Aa</div><h3>Creative typography</h3><p>Expressive type, kinetic headlines and hierarchy.</p></article>
+        <article class="skill glass"><div class="symbol">◌</div><h3>3D & bubbles</h3><p>Floating forms, depth, glow and playful visuals.</p></article>
+        <article class="skill glass"><div class="symbol">✧</div><h3>Glassmorphism</h3><p>Layered translucent surfaces and soft lighting.</p></article>
+        <article class="skill glass"><div class="symbol">↗</div><h3>Interaction</h3><p>Hover states, feedback and delightful details.</p></article>
+      </div>
+    </div></section>
+
+    <section id="work"><div class="wrap reveal">
+      <div class="section-head"><div><div class="mono">03 / Selected concepts</div><h2>Things I've imagined.</h2></div><p>Four fictional project directions to show how a portfolio grid can present different types of work.</p></div>
+      <div class="projects">
+        <article class="project glass"><div class="project-visual"><div class="visual-ring"></div><div class="visual-word">NOVA®</div></div><div class="project-info"><h3>Nova — Digital studio</h3><p>A bold studio landing page with oversized typography and immersive transitions.</p><div class="chips"><span class="chip">Next.js</span><span class="chip">GSAP-style motion</span><span class="chip">Art direction</span></div></div></article>
+        <article class="project glass"><div class="project-visual"><div class="visual-ring"></div><div class="visual-word">flow.</div></div><div class="project-info"><h3>Flow — Productivity app</h3><p>A calm dashboard concept with clear data hierarchy and responsive components.</p><div class="chips"><span class="chip">React JS</span><span class="chip">Dashboard</span><span class="chip">UI system</span></div></div></article>
+        <article class="project glass"><div class="project-visual"><div class="visual-ring"></div><div class="visual-word">FORM</div></div><div class="project-info"><h3>Form — Creative commerce</h3><p>An editorial storefront with layered cards, rich product storytelling and hover detail.</p><div class="chips"><span class="chip">E-commerce</span><span class="chip">Interaction</span><span class="chip">Responsive</span></div></div></article>
+        <article class="project glass"><div class="project-visual"><div class="visual-ring"></div><div class="visual-word">AURA ✳</div></div><div class="project-info"><h3>Aura — Motion experiment</h3><p>A playful visual playground exploring gradients, floating bubbles and kinetic type.</p><div class="chips"><span class="chip">Creative coding</span><span class="chip">CSS motion</span><span class="chip">Visuals</span></div></div></article>
+      </div>
+    </div></section>
+
+    <section id="motion"><div class="wrap reveal">
+      <div class="section-head"><div><div class="mono">04 / The motion lab</div><h2>Little moments matter.</h2></div></div>
+      <div class="motion-panel glass"><div><div class="mono">Type · float · glow</div><h3>Make the interface breathe.</h3><p>Subtle movement can guide attention and add personality. This small CSS-powered scene combines gradient typography, floating bubble shapes and ambient light. The rest of the page uses scroll reveals and interactive hover feedback.</p><a class="button secondary" href="#contact">Build something playful ↗</a></div><div class="motion-stage"><div class="type-demo"><span>Stay curious<span class="gradient">.</span></span></div><i class="motion-bubble mb1"></i><i class="motion-bubble mb2"></i><i class="motion-bubble mb3"></i></div></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap reveal"><div class="contact glass"><div class="contact-glow"></div><div class="mono">05 / Have a good one in mind?</div><h2>Let's make it <span class="gradient">real.</span></h2><p>Have a project, collaboration or just want to say hello? My inbox is always open.</p><a class="button" href="mailto:hello@example.com">hello@example.com <span>↗</span></a></div></div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Your Name. Crafted with curiosity.</span><span>DESIGN · CODE · MOTION</span></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    // Gentle pointer glow on interactive cards; no dependency required.
+    document.querySelectorAll('.skill,.project,.button,.nav-cta').forEach(el => {
+      el.addEventListener('pointermove', event => {
+        const rect = el.getBoundingClientRect();
+        el.style.setProperty('--pointer-x', ((event.clientX - rect.left) / rect.width * 100) + '%');
+        el.style.setProperty('--pointer-y', ((event.clientY - rect.top) / rect.height * 100) + '%');
+      });
+    });
+  </script>
+</body>
+</html>
